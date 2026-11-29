@@ -4118,3 +4118,6 @@
 {"answer":"5.20261128.1","marked_at":1795854440.55156,"reason":"detected_late","source":"npm","subject":"@cloudflare/workers-types"}
 {"answer":"0.55.0","marked_at":1795885643.2152834,"reason":"detected_late","source":"pypi","subject":"uvicorn"}
 {"answer":"v1.108.21","marked_at":1795905928.5323808,"reason":"detected_late","source":"github_release","subject":"BerriAI/litellm"}
+{"answer":"5.20261129.1","marked_at":1795922425.2677689,"reason":"detected_late","source":"npm","subject":"@cloudflare/workers-types"}
+{"answer":"1.111.1","marked_at":1795922425.2677689,"reason":"detected_late","source":"pypi","subject":"litellm"}
+{"answer":"v1.111.1","marked_at":1795922425.2677689,"reason":"detected_late","source":"github_release","subject":"BerriAI/litellm"}
