@@ -4398,3 +4398,7 @@
 {"answer":"7.71.0","marked_at":1796459460.3469913,"reason":"detected_late","source":"npm","subject":"openai"}
 {"answer":"11.3.0","marked_at":1796459460.3469913,"reason":"detected_late","source":"npm","subject":"preact"}
 {"answer":"3.65.0","marked_at":1796459460.3469913,"reason":"detected_late","source":"pypi","subject":"openai"}
+{"answer":"5.108.5","marked_at":1796491785.4269874,"reason":"detected_late","source":"npm","subject":"@tanstack/react-query"}
+{"answer":"6.52.0","marked_at":1796491785.4269874,"reason":"detected_late","source":"npm","subject":"knip"}
+{"answer":"0.165.2","marked_at":1796491785.4269874,"reason":"detected_late","source":"pypi","subject":"fastapi"}
+{"answer":"v2.7.0","marked_at":1796491785.4269874,"reason":"detected_late","source":"github_release","subject":"modelcontextprotocol/servers"}
