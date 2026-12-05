@@ -4386,3 +4386,12 @@
 {"answer":"2026-24678","marked_at":1796406918.881754,"reason":"detected_late","source":"federal_register","subject":"2026-24678"}
 {"answer":"2026-24677","marked_at":1796406918.881754,"reason":"detected_late","source":"federal_register","subject":"2026-24677"}
 {"answer":"2026-24676","marked_at":1796406918.881754,"reason":"detected_late","source":"federal_register","subject":"2026-24676"}
+{"answer":"5.20261203.1","marked_at":1796431327.751413,"reason":"detected_late","source":"npm","subject":"@cloudflare/workers-types"}
+{"answer":"1.13.32","marked_at":1796431327.751413,"reason":"detected_late","source":"pypi","subject":"dagster"}
+{"answer":"1.44.19","marked_at":1796431327.751413,"reason":"detected_late","source":"pypi","subject":"boto3"}
+{"answer":"1.112.2","marked_at":1796431327.751413,"reason":"detected_late","source":"pypi","subject":"litellm"}
+{"answer":"2.61.0","marked_at":1796431327.751413,"reason":"detected_late","source":"pypi","subject":"ray"}
+{"answer":"v1.112.2","marked_at":1796431327.751413,"reason":"detected_late","source":"github_release","subject":"BerriAI/litellm"}
+{"answer":"langchain==1.5.3.dev1","marked_at":1796431327.751413,"reason":"detected_late","source":"github_release","subject":"langchain-ai/langchain"}
+{"answer":"@cloudflare/vite-plugin@1.72.1","marked_at":1796431327.751413,"reason":"detected_late","source":"github_release","subject":"cloudflare/workers-sdk"}
+{"answer":"0001104659-26-134848","marked_at":1796431327.751413,"reason":"detected_late","source":"edgar","subject":"1018724:8-K"}
