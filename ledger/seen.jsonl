@@ -4406,3 +4406,4 @@
 {"answer":"5.108.6","marked_at":1796564484.4545817,"reason":"detected_late","source":"npm","subject":"@tanstack/react-query"}
 {"answer":"2.0.5","marked_at":1796564484.4545817,"reason":"detected_late","source":"npm","subject":"solid-js"}
 {"answer":"2.11.14","marked_at":1796564484.4545817,"reason":"detected_late","source":"npm","subject":"turbo"}
+{"answer":"6.53.0","marked_at":1796592712.911482,"reason":"detected_late","source":"npm","subject":"knip"}
