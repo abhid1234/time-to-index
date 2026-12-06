@@ -4403,3 +4403,6 @@
 {"answer":"0.165.2","marked_at":1796491785.4269874,"reason":"detected_late","source":"pypi","subject":"fastapi"}
 {"answer":"v2.7.0","marked_at":1796491785.4269874,"reason":"detected_late","source":"github_release","subject":"modelcontextprotocol/servers"}
 {"answer":"v1.108.26","marked_at":1796513180.8247664,"reason":"detected_late","source":"github_release","subject":"BerriAI/litellm"}
+{"answer":"5.108.6","marked_at":1796564484.4545817,"reason":"detected_late","source":"npm","subject":"@tanstack/react-query"}
+{"answer":"2.0.5","marked_at":1796564484.4545817,"reason":"detected_late","source":"npm","subject":"solid-js"}
+{"answer":"2.11.14","marked_at":1796564484.4545817,"reason":"detected_late","source":"npm","subject":"turbo"}
