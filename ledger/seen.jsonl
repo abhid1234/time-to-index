@@ -4789,3 +4789,7 @@
 {"answer":"0.13.15","marked_at":1797093394.100105,"reason":"detected_late","source":"github_release","subject":"astral-sh/uv"}
 {"answer":"v1.113.3","marked_at":1797093394.100105,"reason":"detected_late","source":"github_release","subject":"BerriAI/litellm"}
 {"answer":"@biomejs/biome@2.6.11","marked_at":1797093394.100105,"reason":"detected_late","source":"github_release","subject":"biomejs/biome"}
+{"answer":"5.61.0","marked_at":1797143831.7312622,"reason":"detected_late","source":"npm","subject":"svelte"}
+{"answer":"4.23.16","marked_at":1797143831.7312622,"reason":"detected_late","source":"npm","subject":"tsx"}
+{"answer":"1.113.4","marked_at":1797143831.7312622,"reason":"detected_late","source":"pypi","subject":"litellm"}
+{"answer":"v1.113.4","marked_at":1797143831.7312622,"reason":"detected_late","source":"github_release","subject":"BerriAI/litellm"}
