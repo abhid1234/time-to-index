@@ -4793,3 +4793,5 @@
 {"answer":"4.23.16","marked_at":1797143831.7312622,"reason":"detected_late","source":"npm","subject":"tsx"}
 {"answer":"1.113.4","marked_at":1797143831.7312622,"reason":"detected_late","source":"pypi","subject":"litellm"}
 {"answer":"v1.113.4","marked_at":1797143831.7312622,"reason":"detected_late","source":"github_release","subject":"BerriAI/litellm"}
+{"answer":"6.56.0","marked_at":1797200109.5774207,"reason":"detected_late","source":"npm","subject":"knip"}
+{"answer":"4.71.0","marked_at":1797200109.5774207,"reason":"detected_late","source":"npm","subject":"rollup"}
