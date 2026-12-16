@@ -1,13 +1,13 @@
 # Results
 
-_Generated 2026-12-16 03:10 UTC · 97 events · 197 provider probes graded · 54 control probes · $0.89 spent_
+_Generated 2026-12-16 14:23 UTC · 98 events · 201 provider probes graded · 55 control probes · $0.91 spent_
 
 | provider | median TTI | p90 | 24h recall | staleness | text/result | $/1k events | $/1k fresh answers | n |
 |---|---|---|---|---|---|---|---|---|
-| `parallel/fast` | 10m–3.0d | 3.0d–3.0d | 33% (10–70) | 31% (18–47) | 1.3k chars | $1.04 | $24.50 | 47 |
-| `exa/auto` | 10m–3.0d | 10m–3.0d | 62% (31–86) | 56% (39–72) | 1.4k chars | $7.15 | $68.60 | 48 |
-| `brave/web` | 3.0d–3.0d | 3.0d–3.0d | 20% (4–62) | 24% (13–40) | 310 chars | $5.21 | $250.00 | 48 |
-| `parallel/advanced` | 3.0d–3.0d | 3.0d–3.0d | 69% (42–87) | 46% (31–62) | 985 chars | $5.21 | $27.22 | 47 |
+| `parallel/fast` | 10m–3.0d | 3.0d–3.0d | 33% (10–70) | 30% (17–46) | 1.4k chars | $1.04 | $25.00 | 48 |
+| `exa/auto` | 10m–3.0d | 10m–3.0d | 62% (31–86) | 55% (38–70) | 1.5k chars | $7.14 | $70.00 | 49 |
+| `brave/web` | 3.0d–3.0d | 3.0d–3.0d | 20% (4–62) | 24% (13–39) | 310 chars | $5.20 | $255.00 | 49 |
+| `parallel/advanced` | 3.0d–3.0d | 3.0d–3.0d | 69% (42–87) | 45% (30–60) | 988 chars | $5.21 | $27.78 | 48 |
 
 ## Pipeline false-positive rate
 
