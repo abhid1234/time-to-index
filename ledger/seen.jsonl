@@ -5079,3 +5079,8 @@
 {"answer":"2026-25739","marked_at":1797521962.8396068,"reason":"detected_late","source":"federal_register","subject":"2026-25739"}
 {"answer":"2026-25738","marked_at":1797521962.8396068,"reason":"detected_late","source":"federal_register","subject":"2026-25738"}
 {"answer":"2026-25737","marked_at":1797521962.8396068,"reason":"detected_late","source":"federal_register","subject":"2026-25737"}
+{"answer":"22.3.4","marked_at":1797537629.7374063,"reason":"detected_late","source":"npm","subject":"@angular/core"}
+{"answer":"5.0.2","marked_at":1797537629.7374063,"reason":"detected_late","source":"npm","subject":"rollup"}
+{"answer":"0.17.8","marked_at":1797537629.7374063,"reason":"detected_late","source":"pypi","subject":"ruff"}
+{"answer":"0.17.8","marked_at":1797537629.7374063,"reason":"detected_late","source":"github_release","subject":"astral-sh/ruff"}
+{"answer":"v2.16.0","marked_at":1797537629.7374063,"reason":"detected_late","source":"github_release","subject":"pytorch/pytorch"}
