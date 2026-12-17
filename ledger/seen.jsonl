@@ -5084,3 +5084,10 @@
 {"answer":"0.17.8","marked_at":1797537629.7374063,"reason":"detected_late","source":"pypi","subject":"ruff"}
 {"answer":"0.17.8","marked_at":1797537629.7374063,"reason":"detected_late","source":"github_release","subject":"astral-sh/ruff"}
 {"answer":"v2.16.0","marked_at":1797537629.7374063,"reason":"detected_late","source":"github_release","subject":"pytorch/pytorch"}
+{"answer":"23.4.0","marked_at":1797550232.989805,"reason":"detected_late","source":"npm","subject":"stripe"}
+{"answer":"4.176.0","marked_at":1797550232.989805,"reason":"detected_late","source":"npm","subject":"wrangler"}
+{"answer":"0.168.3","marked_at":1797550232.989805,"reason":"detected_late","source":"pypi","subject":"fastapi"}
+{"answer":"1.45.3","marked_at":1797550232.989805,"reason":"detected_late","source":"pypi","subject":"boto3"}
+{"answer":"0.14.0","marked_at":1797550232.989805,"reason":"detected_late","source":"pypi","subject":"uv"}
+{"answer":"0.14.0","marked_at":1797550232.989805,"reason":"detected_late","source":"github_release","subject":"astral-sh/uv"}
+{"answer":"@cloudflare/playground-preview-worker@0.4.1","marked_at":1797550232.989805,"reason":"detected_late","source":"github_release","subject":"cloudflare/workers-sdk"}
