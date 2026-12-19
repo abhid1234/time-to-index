@@ -5178,3 +5178,6 @@
 {"answer":"bun-v1.5.0","marked_at":1797636668.8673136,"reason":"detected_late","source":"github_release","subject":"oven-sh/bun"}
 {"answer":"1.3.5","marked_at":1797636668.8673136,"reason":"detected_late","source":"github_release","subject":"langchain-ai/langgraph"}
 {"answer":"1.151.1","marked_at":1797669397.5864017,"reason":"detected_late","source":"github_release","subject":"microsoft/vscode"}
+{"answer":"6.57.0","marked_at":1797691082.0172448,"reason":"detected_late","source":"npm","subject":"knip"}
+{"answer":"5.62.0","marked_at":1797691082.0172448,"reason":"detected_late","source":"npm","subject":"svelte"}
+{"answer":"1.11.2","marked_at":1797691082.0172448,"reason":"detected_late","source":"pypi","subject":"starlette"}
