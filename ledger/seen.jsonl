@@ -5184,3 +5184,4 @@
 {"answer":"7.80.0","marked_at":1797716776.0706077,"reason":"detected_late","source":"npm","subject":"openai"}
 {"answer":"5.1.0","marked_at":1797716776.0706077,"reason":"detected_late","source":"npm","subject":"rollup"}
 {"answer":"v0.40.25","marked_at":1797716776.0706077,"reason":"detected_late","source":"github_release","subject":"ollama/ollama"}
+{"answer":"2.0.6","marked_at":1797763356.2278094,"reason":"detected_late","source":"npm","subject":"solid-js"}
