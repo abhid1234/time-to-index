@@ -5366,3 +5366,15 @@
 {"answer":"2612.37274","marked_at":1798007959.2183201,"reason":"detected_late","source":"arxiv","subject":"2612.37274"}
 {"answer":"2612.37231","marked_at":1798007959.2183201,"reason":"detected_late","source":"arxiv","subject":"2612.37231"}
 {"answer":"2612.36815","marked_at":1798007959.2183201,"reason":"detected_late","source":"arxiv","subject":"2612.36815"}
+{"answer":"6.58.0","marked_at":1798056360.0274262,"reason":"detected_late","source":"npm","subject":"knip"}
+{"answer":"@cloudflare/vite-plugin@1.72.4","marked_at":1798056360.0274262,"reason":"detected_late","source":"github_release","subject":"cloudflare/workers-sdk"}
+{"answer":"2026-26236","marked_at":1798056360.0274262,"reason":"detected_late","source":"federal_register","subject":"2026-26236"}
+{"answer":"2026-26231","marked_at":1798056360.0274262,"reason":"detected_late","source":"federal_register","subject":"2026-26231"}
+{"answer":"2026-26230","marked_at":1798056360.0274262,"reason":"detected_late","source":"federal_register","subject":"2026-26230"}
+{"answer":"2026-26228","marked_at":1798056360.0274262,"reason":"detected_late","source":"federal_register","subject":"2026-26228"}
+{"answer":"2026-26227","marked_at":1798056360.0274262,"reason":"detected_late","source":"federal_register","subject":"2026-26227"}
+{"answer":"2026-26226","marked_at":1798056360.0274262,"reason":"detected_late","source":"federal_register","subject":"2026-26226"}
+{"answer":"2026-26225","marked_at":1798056360.0274262,"reason":"detected_late","source":"federal_register","subject":"2026-26225"}
+{"answer":"2026-26224","marked_at":1798056360.0274262,"reason":"detected_late","source":"federal_register","subject":"2026-26224"}
+{"answer":"2026-26223","marked_at":1798056360.0274262,"reason":"detected_late","source":"federal_register","subject":"2026-26223"}
+{"answer":"2026-26222","marked_at":1798056360.0274262,"reason":"detected_late","source":"federal_register","subject":"2026-26222"}
