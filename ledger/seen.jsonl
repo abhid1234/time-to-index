@@ -5449,3 +5449,5 @@
 {"answer":"5.114.4","marked_at":1798204688.3791697,"reason":"detected_late","source":"npm","subject":"webpack"}
 {"answer":"0.36.0","marked_at":1798204688.3791697,"reason":"detected_late","source":"pypi","subject":"vllm"}
 {"answer":"v0.36.0","marked_at":1798204688.3791697,"reason":"detected_late","source":"github_release","subject":"vllm-project/vllm"}
+{"answer":"5.108.10","marked_at":1798226573.8200974,"reason":"detected_late","source":"npm","subject":"@tanstack/react-query"}
+{"answer":"0.168.5","marked_at":1798226573.8200974,"reason":"detected_late","source":"pypi","subject":"fastapi"}
