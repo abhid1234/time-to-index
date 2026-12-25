@@ -5414,3 +5414,4 @@
 {"answer":"6.7.5","marked_at":1798121711.6628146,"reason":"detected_late","source":"npm","subject":"antd"}
 {"answer":"1.101.0","marked_at":1798121711.6628146,"reason":"detected_late","source":"github_release","subject":"rust-lang/rust"}
 {"answer":"5.20261223.1","marked_at":1798142649.3400915,"reason":"detected_late","source":"npm","subject":"@cloudflare/workers-types"}
+{"answer":"v0.40.26","marked_at":1798157342.9708424,"reason":"detected_late","source":"github_release","subject":"ollama/ollama"}
