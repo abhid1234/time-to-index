@@ -5446,3 +5446,6 @@
 {"answer":"2612.40876","marked_at":1798178180.076306,"reason":"detected_late","source":"arxiv","subject":"2612.40876"}
 {"answer":"2612.40863","marked_at":1798178180.076306,"reason":"detected_late","source":"arxiv","subject":"2612.40863"}
 {"answer":"2612.40797","marked_at":1798178180.076306,"reason":"detected_late","source":"arxiv","subject":"2612.40797"}
+{"answer":"5.114.4","marked_at":1798204688.3791697,"reason":"detected_late","source":"npm","subject":"webpack"}
+{"answer":"0.36.0","marked_at":1798204688.3791697,"reason":"detected_late","source":"pypi","subject":"vllm"}
+{"answer":"v0.36.0","marked_at":1798204688.3791697,"reason":"detected_late","source":"github_release","subject":"vllm-project/vllm"}
