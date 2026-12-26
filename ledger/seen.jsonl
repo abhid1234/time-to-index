@@ -5452,3 +5452,5 @@
 {"answer":"5.108.10","marked_at":1798226573.8200974,"reason":"detected_late","source":"npm","subject":"@tanstack/react-query"}
 {"answer":"0.168.5","marked_at":1798226573.8200974,"reason":"detected_late","source":"pypi","subject":"fastapi"}
 {"answer":"v2.10.0","marked_at":1798255113.981712,"reason":"detected_late","source":"github_release","subject":"modelcontextprotocol/servers"}
+{"answer":"5.0.6","marked_at":1798280466.6551023,"reason":"detected_late","source":"npm","subject":"hono"}
+{"answer":"12.31.0","marked_at":1798280466.6551023,"reason":"detected_late","source":"npm","subject":"pnpm"}
