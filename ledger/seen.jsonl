@@ -5459,3 +5459,5 @@
 {"answer":"5.108.11","marked_at":1798370939.0779672,"reason":"detected_late","source":"npm","subject":"@tanstack/react-query"}
 {"answer":"6.59.0","marked_at":1798392564.1817696,"reason":"detected_late","source":"npm","subject":"knip"}
 {"answer":"0.169.0","marked_at":1798392564.1817696,"reason":"detected_late","source":"pypi","subject":"fastapi"}
+{"answer":"5.109.0","marked_at":1798407246.9095807,"reason":"detected_late","source":"npm","subject":"@tanstack/react-query"}
+{"answer":"0.169.1","marked_at":1798407246.9095807,"reason":"detected_late","source":"pypi","subject":"fastapi"}
