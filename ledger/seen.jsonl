@@ -5457,3 +5457,5 @@
 {"answer":"0.30.1","marked_at":1798302930.0944197,"reason":"detected_late","source":"pypi","subject":"typer"}
 {"answer":"langchain-core==1.9.7","marked_at":1798329276.287075,"reason":"detected_late","source":"github_release","subject":"langchain-ai/langchain"}
 {"answer":"5.108.11","marked_at":1798370939.0779672,"reason":"detected_late","source":"npm","subject":"@tanstack/react-query"}
+{"answer":"6.59.0","marked_at":1798392564.1817696,"reason":"detected_late","source":"npm","subject":"knip"}
+{"answer":"0.169.0","marked_at":1798392564.1817696,"reason":"detected_late","source":"pypi","subject":"fastapi"}
