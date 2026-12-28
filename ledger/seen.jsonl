@@ -5461,3 +5461,4 @@
 {"answer":"0.169.0","marked_at":1798392564.1817696,"reason":"detected_late","source":"pypi","subject":"fastapi"}
 {"answer":"5.109.0","marked_at":1798407246.9095807,"reason":"detected_late","source":"npm","subject":"@tanstack/react-query"}
 {"answer":"0.169.1","marked_at":1798407246.9095807,"reason":"detected_late","source":"pypi","subject":"fastapi"}
+{"answer":"11.1.1","marked_at":1798448026.2359169,"reason":"detected_late","source":"npm","subject":"storybook"}
