@@ -5529,3 +5529,9 @@
 {"answer":"2612.44661","marked_at":1798538477.5903337,"reason":"detected_late","source":"arxiv","subject":"2612.44661"}
 {"answer":"2612.43986","marked_at":1798538477.5903337,"reason":"detected_late","source":"arxiv","subject":"2612.43986"}
 {"answer":"2612.43859","marked_at":1798538477.5903337,"reason":"detected_late","source":"arxiv","subject":"2612.43859"}
+{"answer":"11.30.0","marked_at":1798566960.8361776,"reason":"detected_late","source":"npm","subject":"@sentry/node"}
+{"answer":"12.8.0","marked_at":1798566960.8361776,"reason":"detected_late","source":"npm","subject":"@nestjs/core"}
+{"answer":"4.23.18","marked_at":1798566960.8361776,"reason":"detected_late","source":"npm","subject":"tsx"}
+{"answer":"0.170.3","marked_at":1798566960.8361776,"reason":"detected_late","source":"pypi","subject":"fastapi"}
+{"answer":"0.31.0","marked_at":1798566960.8361776,"reason":"detected_late","source":"pypi","subject":"typer"}
+{"answer":"0001652044-26-000091","marked_at":1798566960.8361776,"reason":"detected_late","source":"edgar","subject":"1652044:8-K"}
