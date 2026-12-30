@@ -1,6 +1,6 @@
 # Results
 
-_Generated 2026-12-29 23:12 UTC · 108 events · 229 provider probes graded · 62 control probes · $1.03 spent_
+_Generated 2026-12-30 03:34 UTC · 108 events · 229 provider probes graded · 62 control probes · $1.03 spent_
 
 | provider | median TTI | p90 | 24h recall | staleness | text/result | $/1k events | $/1k fresh answers | n |
 |---|---|---|---|---|---|---|---|---|
