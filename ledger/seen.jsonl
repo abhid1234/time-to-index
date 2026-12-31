@@ -5669,3 +5669,7 @@
 {"answer":"2026-26652","marked_at":1798726703.1329951,"reason":"detected_late","source":"federal_register","subject":"2026-26652"}
 {"answer":"2026-26651","marked_at":1798726703.1329951,"reason":"detected_late","source":"federal_register","subject":"2026-26651"}
 {"answer":"2026-26650","marked_at":1798726703.1329951,"reason":"detected_late","source":"federal_register","subject":"2026-26650"}
+{"answer":"7.5.7","marked_at":1798750683.9509895,"reason":"detected_late","source":"npm","subject":"astro"}
+{"answer":"0.170.9","marked_at":1798750683.9509895,"reason":"detected_late","source":"pypi","subject":"fastapi"}
+{"answer":"v1.3.0","marked_at":1798750683.9509895,"reason":"detected_late","source":"github_release","subject":"ggml-org/llama.cpp"}
+{"answer":"astro@7.5.7","marked_at":1798750683.9509895,"reason":"detected_late","source":"github_release","subject":"withastro/astro"}
