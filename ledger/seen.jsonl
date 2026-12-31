@@ -5625,3 +5625,9 @@
 {"answer":"2026-26575","marked_at":1798655574.8938208,"reason":"detected_late","source":"federal_register","subject":"2026-26575"}
 {"answer":"2026-26574","marked_at":1798655574.8938208,"reason":"detected_late","source":"federal_register","subject":"2026-26574"}
 {"answer":"2026-26572","marked_at":1798655574.8938208,"reason":"detected_late","source":"federal_register","subject":"2026-26572"}
+{"answer":"5.20261229.1","marked_at":1798675225.359267,"reason":"detected_late","source":"npm","subject":"@cloudflare/workers-types"}
+{"answer":"7.83.0","marked_at":1798675225.359267,"reason":"detected_late","source":"npm","subject":"openai"}
+{"answer":"0.170.8","marked_at":1798675225.359267,"reason":"detected_late","source":"pypi","subject":"fastapi"}
+{"answer":"1.45.11","marked_at":1798675225.359267,"reason":"detected_late","source":"pypi","subject":"boto3"}
+{"answer":"3.77.0","marked_at":1798675225.359267,"reason":"detected_late","source":"pypi","subject":"openai"}
+{"answer":"3.10.0","marked_at":1798675225.359267,"reason":"detected_late","source":"pypi","subject":"prefect"}
